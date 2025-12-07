@@ -1,0 +1,5 @@
+.vscode/
+Datasheet/
+Digilent_libs/Digilent_libs/
+Digilent_libs/Keypad_module/
+zybo_constraints.xdc

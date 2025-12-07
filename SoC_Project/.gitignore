@@ -1,0 +1,8 @@
+.Xil/
+Digilent_libs/
+SoC_Project.cache/
+SoC_Project.hw/
+SoC_Project.ip_user_files/
+SoC_Project.runs/
+SoC_Project.sim/
+SoC_Project.srcs/
